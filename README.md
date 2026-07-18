@@ -1,4 +1,4 @@
-## 🖥️ MARIE Visual Tutor
+## 🖥️  MARIE Visual Tutor
 
 MARIE Visual Tutor is a beginner-friendly Python desktop app for learning the
 basics of MARIE Assembly. Students can write simple MARIE code, assemble it,
